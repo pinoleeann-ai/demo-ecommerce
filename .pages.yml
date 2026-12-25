@@ -1,0 +1,61 @@
+content:
+  - name: blog
+    label: Blog
+    type: collection
+    path: content/blog
+    fields:
+      - name: title
+        type: string
+      - name: date
+        type: date
+      - name: draft
+        type: boolean
+      - name: description
+        type: string
+      - name: image
+        type: image
+      - name: author
+        type: string
+      - name: body
+        type: rich-text
+  - name: products
+    label: Products
+    type: collection
+    path: content/products
+    filename: "{primary}.md"
+    fields:
+      - name: title
+        type: string
+      - name: date
+        type: date
+      - name: draft
+        type: boolean
+      - name: description
+        type: string
+      - name: price
+        type: string
+      - name: priceBefore
+        type: string
+      - name: shortDescription
+        type: string
+      - name: productID
+        type: string
+      - name: type
+        type: string
+      - name: images
+        type: object
+        list: true
+        fields:
+          - name: image
+            type: image
+      - name: body
+        type: rich-text
+  - name: contact-data
+    type: file
+    path: data/contact.yml
+  - name: faq-data
+    type: file
+    path: data/faq.yml
+  - name: homepage-data
+    type: file
+    path: data/homepage.yml
